@@ -1,4 +1,4 @@
-# HighCPUUsage Runbook
+# HighCPUUsage
 **Symptoms**: CPU usage > 80% for 5+ minutes.
 **Steps**:
 1. Check `kubectl top pods` for CPU usage.
@@ -6,7 +6,7 @@
 3. Investigate logs: `kubectl logs -l app=flask-app`.
 4. If persists, profile app for bottlenecks.
 
-# HighErrorRate Runbook
+# HighErrorRate
 **Symptoms**: Error rate > 0.1/sec for 5+ minutes.
 **Steps**:
 1. Check `kubectl logs -l app=flask-app` for errors.
